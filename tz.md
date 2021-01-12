@@ -12,6 +12,8 @@
 
 [福利四](https://3papa.site/?channel=wp130cs)
 
+[福利五](http://7591127.com/#/?register=1)
+
 恢复访问后激活码大放送
 
 <a href="https://www.51.la/?21041955" target="_blank"><img alt="" src="https://ia.51.la/go1?id=21041955&pvFlag=1" style="border:none" /></a>
