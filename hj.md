@@ -2,7 +2,7 @@
 
 ## 不定时更新，请关注
 
-### GOHome
+### Home
 
 [回家的路线一](https://www.fuli24.lv?from=gzh)
 
