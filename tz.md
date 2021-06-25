@@ -12,7 +12,9 @@
 
 [福利四](https://mtoldz.xyz?ch=hlznl01)
 
-[福利五](https://report.ainfiniteactivity.com/channel/1421015641/60bf51f9c36a2ef298eebb3f)
+[福利五](https://x.xingba69.com/?_c=wbccav)
+
+[福利六](https://66qw.vip)
 
 恢复访问后激活码大放送
 
